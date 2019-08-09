@@ -1,7 +1,9 @@
 1. RISCV-tool-chain
 1.1 Get code
 mkdir riscv-linux
+
 cd riscv-linux/
+
 git clone --recursive https://github.com/riscv/riscv-gnu-toolchain
 1.2 Compile
 sudo apt-get install autoconf automake autotools-dev curl libmpc-dev libmpfr-dev libgmp-dev gawk build-essential bison flex texinfo gperf libtool patchutils bc zlib1g-dev libexpat-dev
